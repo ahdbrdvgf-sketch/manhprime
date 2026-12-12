@@ -13,26 +13,26 @@
 
 [Script]
 # 1. Locket Gold (RevenueCat)
-locket-delete-header = type=http-request,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/delete_header.js
-locket-gold = type=http-response,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/locket_gold.js
+locket-delete-header = type=http-request,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/delete_header.js
+locket-gold = type=http-response,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/locket_gold.js
 
 # 2. Picsart Ultra
-picsart-ultra = type=http-response,pattern=^https?:\/\/api\.picsart\.com\/gw-v2\/shop\/subscription\/apple\/purchases,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/picsart_ultra.js
+picsart-ultra = type=http-response,pattern=^https?:\/\/api\.picsart\.com\/gw-v2\/shop\/subscription\/apple\/purchases,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/picsart_ultra.js
 
 # 3. CamScanner VIP
-camscanner-vip = type=http-response,pattern=^https?:\/\/api-cs\.intsig\.net\/purchase\/cs\/query_property,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/camscanner_vip.js
+camscanner-vip = type=http-response,pattern=^https?:\/\/api-cs\.intsig\.net\/purchase\/cs\/query_property,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/camscanner_vip.js
 
 # 4. SoundCloud Go+
-soundcloud-go = type=http-response,pattern=^https?:\/\/api-mobile\.soundcloud\.com\/configuration\/ios,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/soundcloud_go.js
+soundcloud-go = type=http-response,pattern=^https?:\/\/api-mobile\.soundcloud\.com\/configuration\/ios,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/soundcloud_go.js
 
 # 5. Truecaller Pro
-truecaller-pro = type=http-response,pattern=^https?:\/\/(api4|premium-asia-south1)\.truecaller\.com\/v\d\/subscriptions\/status,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/truecaller_pro.js
+truecaller-pro = type=http-response,pattern=^https?:\/\/(api4|premium-asia-south1)\.truecaller\.com\/v\d\/subscriptions\/status,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/truecaller_pro.js
 
 # 6. Duolingo Super
-duolingo-super = type=http-response,pattern=^https?:\/\/ios-api-2\.duolingo\.com\/2017-06-30\/(users\/|batch),requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/duolingo_super.js
+duolingo-super = type=http-response,pattern=^https?:\/\/ios-api-2\.duolingo\.com\/2017-06-30\/(users\/|batch),requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/duolingo_super.js
 
 # 7. ELSA Speak Pro
-elsa-pro = type=http-response,pattern=^https?:\/\/pool\.elsanow\.io\/user\/api\/v\d\/purchase,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/elsa_pro.js
+elsa-pro = type=http-response,pattern=^https?:\/\/pool\.elsanow\.io\/user\/api\/v\d\/purchase,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/manhprime07/manhprime/main/scripts/elsa_pro.js
 
 [MITM]
 hostname = %APPEND% api.revenuecat.com, *.googlevideo.com, youtubei.googleapis.com, spclient.wg.spotify.com, api.picsart.com, api-cs.intsig.net, api-mobile.soundcloud.com, api4.truecaller.com, premium-asia-south1.truecaller.com, ios-api-2.duolingo.com, pool.elsanow.io
