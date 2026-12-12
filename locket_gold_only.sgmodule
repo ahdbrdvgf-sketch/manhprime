@@ -1,0 +1,12 @@
+#!name=manhprime - Locket Gold
+#!desc=Mo khoa Locket Gold cuc bo tren Shadowrocket (khong can VPS). Thay TEN_GITHUB bang ten tai khoan GitHub cua ban.
+
+[URL Rewrite]
+# Bo qua cache ETag cua RevenueCat bang script ben duoi
+
+[Script]
+locket-delete-header = type=http-request,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/delete_header.js
+locket-gold = type=http-response,pattern=^https?:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/TEN_GITHUB/manhprime/main/scripts/locket_gold.js
+
+[MITM]
+hostname = %APPEND% api.revenuecat.com
